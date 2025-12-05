@@ -1,0 +1,36 @@
+h1{
+    color: rgb(117, 109, 226);
+    font-size: 50px;
+    text-align: center;
+    }
+
+body{background-color: rgb(178, 199, 219);}
+
+img {display: block;
+    margin: 0 auto;
+    }
+
+button{background-color: rgb(117, 109, 226);
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+    }
+
+a{ color: rgb(252, 251, 255);
+    font-family: cursive;
+    }
+
+.galeria{display: flex;
+    justify-content: center;
+    align-items: center;<
+    }
+    
+p{color: rgb(17, 81, 177);
+    font-size: 20px;
+    font-style: oblique;
+    text-align: center;
+    }
+    
+div{align-content: center;
+    }
+
